@@ -38,6 +38,8 @@ if (NOT glm_FOUND)
     FetchContent_MakeAvailable(glm)
 endif()
 
-add_executable(VulkanLearning main.cpp)
+add_executable(VulkanLearning main.cpp
+        Application.h
+        Application.cpp)
 
 target_link_libraries(VulkanLearning PRIVATE glfw Vulkan::Vulkan glm::glm)
